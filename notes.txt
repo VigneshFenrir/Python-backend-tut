@@ -1,0 +1,52 @@
+instll python
+create repo in git
+then inside first step create venv- virtual env
+command: python -m venv vick-env
+
+now need to activate env
+command: vick-env\Scripts\activate
+
+now going to install django for that we will use pip module too install django
+command:python -m pip install Django
+
+for find the django version
+command:django-admin --version
+
+for start one new django project
+command: django-admin startproject myapp
+
+for run the server
+command: python manage.py runserver
+
+for create apps like blog,ollivbreak,medical tourism
+command:python manage.py startapp blog
+
+===>once the app created we need register that in myapp(first created using startproject)>settings>intalledapps
+
+view functions in blog>views
+
+how to setup routes in python:
+first create urls file in apps(blog,medical).
+then in views file create one function 
+def index:
+  return httpResponse("hello").
+
+in urls page import that using dnjamgo.url import path
+from . import views
+
+urlpatterns=[path("",view.index,name='index')]
+
+then you have to upload these in main app urls which have admin there you need to add these url by:
+
+from django.urls import path,include
+
+path("",include("blog.urls)) =======> inside blog file having urls
+
+
+for reqirement text 
+(vick-env) PS D:\vick-docs\Python-backend-tut\myapp> pip freeze > requirements.txt
+
+for install
+pip install -r requirements.txt
+
+
